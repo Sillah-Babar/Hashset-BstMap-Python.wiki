@@ -4,7 +4,7 @@ The project takes into account the imperability of data analysis when it comes t
 ## Sets:
 Sets in python is a structure that can hold a list of elements given that it wont add an element that already exists in the set. This particular quality of the set structure can be used to count the number of unique elements in a data file.
 
-## Dictioanary:
+## Dictionary:
 Another important in built python structure is a dictionary that exists as a list of key , value pairs whereby one key can have many values associated with it. This particular quality of the dictionary can help us compute the frequency of each word occurring , that is each word can be added as a key. If the word occurs again then the value of the word is incremented , thereby maintaining the frequency of the word. We use both these inbuilt structures to compute the unique words and frequency. Above this we also use data structures that we have learnt in our courses to compute the same values. The data strcutures we will be creating is the Binary Search tree which will serve as a dictionary and Hashset which will serve the purpose of the set. The datastructures core goal is to reduce the processing time .
 
 ## Hashset
